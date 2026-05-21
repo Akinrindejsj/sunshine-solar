@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us | Sunshine Solar Systems Ghana</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .energy-gradient {
+            background: linear-gradient(to right, #fabd00, #fdc003);
+        }
+        .bg-soft-cream {
+            background-color: #fdfcf9;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#dadada",
+                    "error-container": "#ffdad6",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-error-container": "#93000a",
+                    "primary-fixed-dim": "#91d78a",
+                    "tertiary": "#583100",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#6c5000",
+                    "inverse-primary": "#91d78a",
+                    "on-primary-container": "#90d689",
+                    "primary-container": "#1b5e20",
+                    "primary-fixed": "#acf4a4",
+                    "on-tertiary-fixed": "#2c1600",
+                    "tertiary-fixed-dim": "#ffb870",
+                    "secondary-fixed-dim": "#fabd00",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "surface-container-high": "#e8e8e8",
+                    "outline-variant": "#c0c9bb",
+                    "on-background": "#1a1c1c",
+                    "background": "#f9f9f9",
+                    "secondary-fixed": "#ffdf9e",
+                    "surface-container-low": "#f3f3f3",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-container": "#794500",
+                    "secondary": "#785900",
+                    "on-tertiary-fixed-variant": "#693c00",
+                    "surface": "#f9f9f9",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#002203",
+                    "secondary-container": "#fdc003",
+                    "primary": "#00450d",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-secondary-fixed": "#261a00",
+                    "on-primary-fixed-variant": "#0c5216",
+                    "surface-container": "#eeeeee",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#2a6b2c",
+                    "on-surface-variant": "#41493e",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#ffdcbe",
+                    "inverse-surface": "#2f3131",
+                    "on-tertiary-container": "#ffb66b",
+                    "outline": "#717a6d",
+                    "on-secondary-fixed-variant": "#5b4300",
+                    "on-surface": "#1a1c1c",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "margin-desktop": "64px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "stack-sm": "12px",
+                    "stack-lg": "48px",
+                    "unit": "8px",
+                    "stack-md": "24px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Montserrat"],
+                    "display-lg-mobile": ["Montserrat"],
+                    "button-text": ["Montserrat"],
+                    "label-caps": ["Inter"],
+                    "headline-md": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "button-text": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.03em", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.08em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-soft-cream text-on-surface selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-surface-container/70 backdrop-blur-md border-b border-white/10 shadow-[0px_4px_20px_rgba(27,94,32,0.04)] transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit-stack-sm max-w-container-max mx-auto h-20">
+<div class="font-display-lg text-headline-sm font-bold text-primary dark:text-primary-fixed">
+                Sunshine Solar
+            </div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-button-text text-button-text text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-transform hover:scale-105" href="index.html">Home</a>
+<a class="font-button-text text-button-text text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-transform hover:scale-105" href="about.html">About</a>
+<a class="font-button-text text-button-text text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-transform hover:scale-105" href="services.html">Services</a>
+<a class="font-button-text text-button-text text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-transform hover:scale-105" href="projects.html">Projects</a>
+<a class="font-button-text text-button-text text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-transform hover:scale-105" href="products.html">Products</a>
+<a class="font-button-text text-button-text text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-transform hover:scale-105" href="#">Blog</a>
+</div>
+<div class="flex items-center gap-3">
+<a class="hidden md:inline-block bg-primary text-on-primary font-button-text px-6 py-3 rounded-full hover:scale-105 transition-transform shadow-lg" href="contact.html">Get a Quote</a>
+<button id="mobile-menu-btn" class="md:hidden p-2" aria-label="Toggle menu">
+<span id="menu-icon" class="material-symbols-outlined text-primary text-3xl">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-md border-t border-outline-variant px-margin-mobile py-6 space-y-4">
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="index.html">Home</a>
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="about.html">About</a>
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="services.html">Services</a>
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="projects.html">Projects</a>
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="products.html">Products</a>
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="#">Blog</a>
+<a class="block w-full text-center bg-primary text-on-primary px-6 py-3 rounded-full font-button-text text-button-text mt-2" href="contact.html">Get a Quote</a>
+</div>
+</nav>
+<main class="pt-32 pb-stack-lg">
+<!-- Header Section -->
+<header class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-stack-lg">
+<div class="relative rounded-3xl overflow-hidden py-stack-lg px-stack-md flex items-center justify-center text-center">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A cinematic, high-key wide shot of a modern sustainable residential building in Accra, Ghana, with sleek solar panels reflecting the warm, golden afternoon sun. The sky is a clear, vibrant blue, emphasizing the 'sun-drenched' luxury aesthetic of the brand. The lighting is soft and airy, creating a professional yet welcoming atmosphere that blends green technology with high-end architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPgoXXS7ZQZMBnJgpaCwH_59obBSOv9tvDeun2trlq9h6x9bN9LXbJ3mPMXbtAV_VVxnY1T2mSkpb8A1XSGQ1JQaI4TM8Br3_21IBgYtumJqYd_kSG74oFKih3GPmceBIGFYrGh8j6EVu9UI2TnE3XkTu25SnBlIRJ2lG32GvlsIz24DPqw6r-9FQ0uLfnHOr6JhMwvOoVuNMQxnhTT7iaLQnimJsX4qdfihae8rYDVVUwiAxjAcIcKB8H96nGsRcIs2LV4RNi24o"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/80 to-secondary/40 backdrop-blur-[2px]"></div>
+</div>
+<div class="relative z-10">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-stack-sm max-w-3xl mx-auto">
+                        Start Your Energy Independence Journey
+                    </h1>
+<p class="font-body-lg text-body-lg text-white/90 max-w-xl mx-auto">
+                        Connect with Ghana's premier solar experts. Whether it's for your home or business, we're here to guide you toward a cleaner, more affordable future.
+                    </p>
+</div>
+</div>
+</header>
+<!-- Split Layout: Form & Details -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-12 gap-gutter mb-stack-lg">
+<!-- Left: Contact Form -->
+<div class="lg:col-span-7 glass-card p-stack-md rounded-3xl shadow-[0px_4px_20px_rgba(27,94,32,0.04)]">
+<div class="mb-8">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Send us a Message</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">We'll get back to you within 24 hours.</p>
+</div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant px-1">Full Name</label>
+<input class="w-full bg-surface-container-lowest border-none focus:ring-0 focus:border-b-2 focus:border-secondary transition-all rounded-lg p-4 font-body-md" placeholder="Kofi Mensah" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant px-1">Email Address</label>
+<input class="w-full bg-surface-container-lowest border-none focus:ring-0 focus:border-b-2 focus:border-secondary transition-all rounded-lg p-4 font-body-md" placeholder="kofi@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant px-1">Project Type</label>
+<select class="w-full bg-surface-container-lowest border-none focus:ring-0 focus:border-b-2 focus:border-secondary transition-all rounded-lg p-4 font-body-md appearance-none">
+<option>Residential Installation</option>
+<option>Commercial Solar Farm</option>
+<option>Solar Maintenance</option>
+<option>Consultancy</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant px-1">Message</label>
+<textarea class="w-full bg-surface-container-lowest border-none focus:ring-0 focus:border-b-2 focus:border-secondary transition-all rounded-lg p-4 font-body-md" placeholder="Tell us about your energy needs..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary font-button-text text-button-text py-5 rounded-xl hover:scale-[1.02] transition-transform shadow-lg flex items-center justify-center gap-2" type="submit">
+                        Send My Inquiry
+                        <span class="material-symbols-outlined">send</span>
+</button>
+</form>
+</div>
+<!-- Right: Contact Details -->
+<div class="lg:col-span-5 flex flex-col gap-gutter">
+<!-- Location Card -->
+<div class="glass-card p-stack-md rounded-3xl flex-1 shadow-[0px_4px_20px_rgba(27,94,32,0.04)]">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+                        Visit Us
+                    </h3>
+<div class="space-y-6">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">Our Office</p>
+<p class="font-body-lg text-body-lg font-semibold">Eduardo Mohdlana Rd, Accra, Ghana</p>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">Phone Number</p>
+<p class="font-body-lg text-body-lg font-semibold text-primary">+233 55 560 7878</p>
+</div>
+<div class="pt-4">
+<a class="flex items-center justify-center gap-3 bg-[#25D366] text-white py-4 rounded-xl font-button-text hover:scale-105 transition-transform shadow-md" href="https://wa.me/233555607878">
+<span class="material-symbols-outlined">chat</span>
+                                Chat on WhatsApp
+                            </a>
+</div>
+</div>
+</div>
+<!-- Business Hours Card -->
+<div class="bg-primary-container text-on-primary-container p-stack-md rounded-3xl shadow-lg">
+<h3 class="font-headline-sm text-headline-sm mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined">schedule</span>
+                        Business Hours
+                    </h3>
+<div class="space-y-3">
+<div class="flex justify-between border-b border-white/10 pb-2">
+<span class="font-body-md">Monday - Friday</span>
+<span class="font-body-md font-bold">8:00 AM - 5:00 PM</span>
+</div>
+<div class="flex justify-between border-b border-white/10 pb-2">
+<span class="font-body-md">Saturday</span>
+<span class="font-body-md font-bold">9:00 AM - 2:00 PM</span>
+</div>
+<div class="flex justify-between text-white/60">
+<span class="font-body-md">Sunday</span>
+<span class="font-body-md font-bold">Closed</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-stack-lg">
+<div class="w-full h-[450px] rounded-3xl overflow-hidden shadow-xl border-4 border-white">
+<div class="w-full h-full bg-surface-dim relative group cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="A stylized, clean map view of Accra, Ghana, centered on Eduardo Mohdlana Road. The map design uses a light-mode interface palette with subtle green routes and highlights on key architectural solar installations. A custom pin icon with the Sunshine Solar brand logo marks the headquarters, and the image captures the high-end, professional look of a modern corporate utility map." data-location="Accra, Ghana" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcs-oKro2IghAnddncwr-LH2XdwPMEYm4-0alTR_cm5zoGimoh32K186AD6g4zf68NjQsvlNXvAfR6kuCAdqwrFPzhrceiUyx6bXHk5ErUdeQs12MKRZiS1_77rV1imkl6Dl78IFLucHhQ9-Cyi0Vk9aSZ11qxhIYFxOcmIo9jDmDcS87wUWEkO_aiw2V0ga0MuuBIXQpiZL2lG-tEJ_cTeT9R-GDeyQdegPpFXJDCp_aYfbvlqDpqNSvtddTaarnaIE6A1kxAY-s"/>
+<div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-300"></div>
+<div class="absolute bottom-6 left-6 glass-card p-4 rounded-xl flex items-center gap-3">
+<div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-white">explore</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-primary">Get Directions</p>
+<p class="font-body-md font-semibold">Open in Google Maps</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Socials Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Join Our Solar Community</h2>
+<div class="flex flex-wrap justify-center gap-stack-md">
+<a class="glass-card w-20 h-20 rounded-2xl flex items-center justify-center hover:bg-secondary-container hover:text-on-secondary-container transition-all hover:-translate-y-2 group shadow-sm" href="#">
+<span class="material-symbols-outlined text-3xl">public</span>
+</a>
+<a class="glass-card w-20 h-20 rounded-2xl flex items-center justify-center hover:bg-secondary-container hover:text-on-secondary-container transition-all hover:-translate-y-2 group shadow-sm" href="#">
+<span class="material-symbols-outlined text-3xl">linked_camera</span>
+</a>
+<a class="glass-card w-20 h-20 rounded-2xl flex items-center justify-center hover:bg-secondary-container hover:text-on-secondary-container transition-all hover:-translate-y-2 group shadow-sm" href="#">
+<span class="material-symbols-outlined text-3xl">brand_awareness</span>
+</a>
+<a class="glass-card w-20 h-20 rounded-2xl flex items-center justify-center hover:bg-secondary-container hover:text-on-secondary-container transition-all hover:-translate-y-2 group shadow-sm" href="#">
+<span class="material-symbols-outlined text-3xl">work</span>
+</a>
+</div>
+<p class="font-body-md text-on-surface-variant mt-6">Follow us for daily tips on sustainable living and latest project updates.</p>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest w-full border-t border-outline-variant transition-all duration-200">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-stack-lg max-w-container-max mx-auto">
+<div class="space-y-4">
+<div class="font-headline-sm text-headline-sm font-black text-primary">Sunshine Solar</div>
+<p class="font-body-md text-on-surface-variant">Powering West Africa with clean, reliable, and affordable solar energy solutions for generations to come.</p>
+</div>
+<div class="space-y-4">
+<p class="font-label-caps text-label-caps text-primary">Resources</p>
+<ul class="space-y-2">
+<li><a class="font-body-md text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform inline-block" href="#">Solar Calculator</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform inline-block" href="#">Sustainability Report</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform inline-block" href="#">FAQ</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<p class="font-label-caps text-label-caps text-primary">Legal</p>
+<ul class="space-y-2">
+<li><a class="font-body-md text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform inline-block" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform inline-block" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<p class="font-label-caps text-label-caps text-primary">Newsletter</p>
+<div class="flex gap-2">
+<input class="bg-white rounded-lg px-4 py-2 text-body-md border-none ring-1 ring-outline-variant focus:ring-secondary w-full" placeholder="Email" type="email"/>
+<button class="bg-primary text-white px-4 py-2 rounded-lg hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-sm border-t border-outline-variant/30 text-center md:text-left">
+<p class="font-body-md text-on-surface-variant text-sm opacity-70">
+                © 2024 Sunshine Solar Systems Ghana Limited. All rights reserved.
+            </p>
+</div>
+</footer>
+<script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                menuIcon.textContent = mobileMenu.classList.contains('hidden') ? 'menu' : 'close';
+            });
+        }
+
+        // Micro-interactions for form inputs
+        const inputs = document.querySelectorAll('input, select, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.querySelector('label').classList.add('text-secondary');
+            });
+            input.addEventListener('blur', () => {
+                input.parentElement.querySelector('label').classList.remove('text-secondary');
+            });
+        });
+
+        // Simple parallax-ish effect on hero images
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroImage = document.querySelector('header img');
+            if (heroImage) {
+                heroImage.style.transform = `translateY(${scrolled * 0.1}px)`;
+            }
+        });
+    </script>
+</body></html>

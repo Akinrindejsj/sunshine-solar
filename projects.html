@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Projects &amp; Installations | Sunshine Solar Systems Ghana</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-auto-rows: 10px;
+        }
+        .masonry-item {
+            grid-row-end: span 26;
+        }
+        .masonry-item.tall {
+            grid-row-end: span 40;
+        }
+        .masonry-item.wide {
+            grid-row-end: span 32;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#dadada",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-error-container": "#93000a",
+                        "primary-fixed-dim": "#91d78a",
+                        "tertiary": "#583100",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#6c5000",
+                        "inverse-primary": "#91d78a",
+                        "on-primary-container": "#90d689",
+                        "primary-container": "#1b5e20",
+                        "primary-fixed": "#acf4a4",
+                        "on-tertiary-fixed": "#2c1600",
+                        "tertiary-fixed-dim": "#ffb870",
+                        "secondary-fixed-dim": "#fabd00",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#f9f9f9",
+                        "surface-container-high": "#e8e8e8",
+                        "outline-variant": "#c0c9bb",
+                        "on-background": "#1a1c1c",
+                        "background": "#f9f9f9",
+                        "secondary-fixed": "#ffdf9e",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-variant": "#e2e2e2",
+                        "tertiary-container": "#794500",
+                        "secondary": "#785900",
+                        "on-tertiary-fixed-variant": "#693c00",
+                        "surface": "#f9f9f9",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#002203",
+                        "secondary-container": "#fdc003",
+                        "primary": "#00450d",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-secondary-fixed": "#261a00",
+                        "on-primary-fixed-variant": "#0c5216",
+                        "surface-container": "#eeeeee",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#2a6b2c",
+                        "on-surface-variant": "#41493e",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdcbe",
+                        "inverse-surface": "#2f3131",
+                        "on-tertiary-container": "#ffb66b",
+                        "outline": "#717a6d",
+                        "on-secondary-fixed-variant": "#5b4300",
+                        "on-surface": "#1a1c1c",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "stack-sm": "12px",
+                        "stack-lg": "48px",
+                        "unit": "8px",
+                        "stack-md": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "button-text": ["Montserrat"],
+                        "label-caps": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "button-text": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.03em", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.08em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-surface-container/70 backdrop-blur-md border-b border-white/10 shadow-[0px_4px_20px_rgba(27,94,32,0.04)]">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit-stack-sm max-w-container-max mx-auto h-20">
+<div class="font-display-lg text-headline-sm font-bold text-primary dark:text-primary-fixed">
+                Sunshine Solar
+            </div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-on-surface-variant dark:text-surface-variant font-button-text text-button-text hover:text-secondary dark:hover:text-secondary-fixed transition-transform hover:scale-105" href="index.html">Home</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-button-text text-button-text hover:text-secondary dark:hover:text-secondary-fixed transition-transform hover:scale-105" href="about.html">About</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-button-text text-button-text hover:text-secondary dark:hover:text-secondary-fixed transition-transform hover:scale-105" href="services.html">Services</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-secondary font-bold font-button-text text-button-text hover:text-secondary dark:hover:text-secondary-fixed transition-transform hover:scale-105" href="projects.html">Projects</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-button-text text-button-text hover:text-secondary dark:hover:text-secondary-fixed transition-transform hover:scale-105" href="products.html">Products</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-button-text text-button-text hover:text-secondary dark:hover:text-secondary-fixed transition-transform hover:scale-105" href="#">Blog</a>
+</div>
+<div class="flex items-center gap-3">
+<a class="hidden md:inline-block bg-primary text-on-primary px-6 py-3 rounded-full font-button-text text-button-text hover:scale-105 transition-all shadow-md" href="contact.html">Get a Quote</a>
+<button id="mobile-menu-btn" class="md:hidden p-2" aria-label="Toggle menu">
+<span id="menu-icon" class="material-symbols-outlined text-primary text-3xl">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-md border-t border-outline-variant px-margin-mobile py-6 space-y-4">
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="index.html">Home</a>
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="about.html">About</a>
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="services.html">Services</a>
+<a class="block font-button-text text-button-text text-primary border-b border-outline-variant/30 pb-3" href="projects.html">Projects</a>
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="products.html">Products</a>
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="#">Blog</a>
+<a class="block w-full text-center bg-primary text-on-primary px-6 py-3 rounded-full font-button-text text-button-text mt-2" href="contact.html">Get a Quote</a>
+</div>
+</nav>
+<!-- Hero Header Section -->
+<header class="pt-40 pb-20 px-margin-mobile md:px-margin-desktop bg-gradient-to-b from-primary-fixed/20 to-transparent">
+<div class="max-w-container-max mx-auto text-center">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">PORTFOLIO</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Empowering Projects Across Ghana</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Witness the transition to clean energy. From Accra's residential rooftops to large-scale industrial solar farms in Kumasi, we are lighting up the nation.
+            </p>
+</div>
+</header>
+<!-- Filterable Gallery Section -->
+<section class="py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Category Filters -->
+<div class="flex flex-wrap justify-center gap-4 mb-stack-md">
+<button class="px-6 py-2 rounded-full border border-primary bg-primary text-on-primary font-button-text text-button-text transition-all">All Projects</button>
+<button class="px-6 py-2 rounded-full border border-outline text-on-surface-variant hover:border-primary hover:text-primary font-button-text text-button-text transition-all">Residential</button>
+<button class="px-6 py-2 rounded-full border border-outline text-on-surface-variant hover:border-primary hover:text-primary font-button-text text-button-text transition-all">Commercial</button>
+<button class="px-6 py-2 rounded-full border border-outline text-on-surface-variant hover:border-primary hover:text-primary font-button-text text-button-text transition-all">Batteries</button>
+<button class="px-6 py-2 rounded-full border border-outline text-on-surface-variant hover:border-primary hover:text-primary font-button-text text-button-text transition-all">Maintenance</button>
+</div>
+<!-- Masonry Gallery -->
+<div class="masonry-grid gap-gutter">
+<!-- Item 1: Residential Tall -->
+<div class="masonry-item tall relative group overflow-hidden rounded-xl glass-card shadow-[0px_4px_20px_rgba(27,94,32,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A modern luxury villa in an upscale Accra neighborhood featuring a sleek rooftop solar panel installation. The architectural lines are clean, with the glass balcony reflecting the golden hour sun. The scene is bright and airy, emphasizing an eco-luxury lifestyle with lush green landscaping surrounding the property." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAicIrl5HWRGCCpAP1P88j5h0l4AldGnSOBHKNDYUbzSDxvsM7xCWM7jItOzIKIfDdHtOvKsO_zDInvUh5vVSSjuOpqG8zQbiVCG9yHxLPeGyvovPvVczQXppBZGKro2jseonKFcC04xwXlBQAMROAO_tpV7bnAeLSxo_MsUQ66NKjV8JsCXYVljsgWs5T6OiukXKqNsQypTS-UecS5ra2jhTeWMFGsVaZRUY7rl24yAwzcjU7cJiHiCo1sdSsdxLRWfLRaN_npXq8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+<span class="font-label-caps text-label-caps text-secondary-fixed mb-1">RESIDENTIAL</span>
+<h3 class="font-headline-sm text-headline-sm text-white">The Legon Estate Project</h3>
+<p class="text-white/80 font-body-md text-sm mt-2">15kW Hybrid System with Smart Monitoring.</p>
+</div>
+</div>
+<!-- Item 2: Commercial Wide -->
+<div class="masonry-item wide relative group overflow-hidden rounded-xl glass-card shadow-[0px_4px_20px_rgba(27,94,32,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="An expansive industrial warehouse roof covered in hundreds of high-efficiency solar panels under a clear blue Ghana sky. The perspective is from a drone, showing the massive scale of the installation. The lighting is harsh and bright, reflecting a professional, large-scale engineering feat in renewable energy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhcYmMVeWrQ3oIu9KjL5OeOK63nJNrOFKhqEnBk87-sJN5PJ12gvFF8UDQ4Rd21tM06Kow_vJtlQy5HfgaLYj9FjVjJWuZvTeEQ_X-onHwboZEaS3QzeQrb4mxx4pfoXK15Iy5XdxF8C0A4V6g77GeD7myd3EimFLnFMIvpqRGnSVHJAqm2QzYtsctmxsKvZ21uSWApFk7nOVYkxpsT1XdxYPZhpfZAguYmtsdDo1leQREGrT17fbvkoamI69Gt9jLzMHUovU_b-8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+<span class="font-label-caps text-label-caps text-secondary-fixed mb-1">COMMERCIAL</span>
+<h3 class="font-headline-sm text-headline-sm text-white">Tema Industrial Zone</h3>
+<p class="text-white/80 font-body-md text-sm mt-2">250kW Grid-Tie solar array for manufacturing.</p>
+</div>
+</div>
+<!-- Item 3: Batteries -->
+<div class="masonry-item relative group overflow-hidden rounded-xl glass-card shadow-[0px_4px_20px_rgba(27,94,32,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A clean, minimalist indoor utility room featuring a wall-mounted lithium-ion battery storage system. The batteries are sleek and modern with subtle status indicator lights. The room is brightly lit with high-key corporate lighting, showcasing the precision and high-tech nature of modern energy storage solutions." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY8Fqf3rU_JzdjtSGXKRlWxedzzn8DCKd4UrYKinxkS3SJF9WHe_iGNM6zFqZYYvwcM7AKUM7WKOrewS0fawuEroa8FIzlKlCafZqyeKPK_gPj2DUJdkyI_Ny4J4WCN2tq7GLu98Jm1c_UbbtiDY6GFlODj2obMCR5SgXYL4jO7kQ9LHSwdglHpB8x4vD_bZyUO8a4oJQBmMbDb4t9y20kDxxk0ryBSzp6VVZyiYB1qxko-AMtbz7GsCQAoWHy6MY1m7pK8zu9-_4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+<span class="font-label-caps text-label-caps text-secondary-fixed mb-1">BATTERIES</span>
+<h3 class="font-headline-sm text-headline-sm text-white">East Legon Backup</h3>
+<p class="text-white/80 font-body-md text-sm mt-2">Premium 40kWh ESS for 24/7 reliability.</p>
+</div>
+</div>
+<!-- Item 4: Solar Farm Tall -->
+<div class="masonry-item tall relative group overflow-hidden rounded-xl glass-card shadow-[0px_4px_20px_rgba(27,94,32,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A lush landscape in rural Ghana where rows of ground-mounted solar panels follow the contours of the land. The sun is setting, casting long shadows and a warm orange glow over the grass. The aesthetic is hopeful and serene, blending technology with the natural environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0lauCjtJaJ0EV_GnVqqUNnjHQCTu_DyJICY9U5OPhQYaH_hb68cpgtxVM_sG7h5f7QCP2OE3Pa4NRRFzMcoFSrONC-5UO8gO7KoZZr0mNmsuOANNf9kZj6UQh_ewGmdIQc5SImmjRPxs1nVRIYHNB7GnaeYZZ_m-wHZLEvSQI_3lzlRnPifbBbh5D2kWhKFAtyDdir0PUheTNc709AH_z-j7WJWJDNU_g9d4ixH0EJbB-IySU3AC2lYmDUxI2XkRFZEAfyCSKKLk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+<span class="font-label-caps text-label-caps text-secondary-fixed mb-1">UTILITY</span>
+<h3 class="font-headline-sm text-headline-sm text-white">Kumasi Solar Cluster</h3>
+<p class="text-white/80 font-body-md text-sm mt-2">Community-scale energy generation.</p>
+</div>
+</div>
+<!-- Item 5: Maintenance -->
+<div class="masonry-item relative group overflow-hidden rounded-xl glass-card shadow-[0px_4px_20px_rgba(27,94,32,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A professional solar technician in a high-visibility branded vest and safety gear inspecting a solar array. The technician is using a tablet for diagnostics. The image captures the commitment to quality and ongoing support, set against a backdrop of a clear, bright morning sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAU5LhVWXU8ww2C181jU_ETPWX4zVUwFQjtyimHJWCL6ZLKpUZWbt09j8jzaIkc94vmyT_VbqJncg_lNGH6l_J4p7mfD5PAa8ayuWJNp2vah0hb_V020H_gbSt4a1Mhh-ljwZQhZrqL4wOsSXJPC1czSRtWZsiO1kET6tDpW59JFJ3VlKcPcdvGs0GVvovkFmsV_JA1OLq1THSvHxODr8BRGtAATlGDQXEQ-twoHz1Ndb0bOTzwCoThmmPUk-p0KgSbpaJptmUCk5I"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+<span class="font-label-caps text-label-caps text-secondary-fixed mb-1">MAINTENANCE</span>
+<h3 class="font-headline-sm text-headline-sm text-white">Asset Optimization</h3>
+<p class="text-white/80 font-body-md text-sm mt-2">Bi-annual cleaning and health checks.</p>
+</div>
+</div>
+<!-- Item 6: Residential Small -->
+<div class="masonry-item wide relative group overflow-hidden rounded-xl glass-card shadow-[0px_4px_20px_rgba(27,94,32,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A close-up shot of high-end monocrystalline solar panels being installed on a red-tiled roof. The sky is a deep, vibrant blue. The image emphasizes the premium build quality of the components and the expert precision of the installation crew. The lighting is bright and clean." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1DpY8s8GaGLrb6UOD4jh7TnijDdjJ5lDflJYY1PQcT7XRAkItkPPDkt2TByzq85S8jM_QhKWITohYB8Rl6CNRn2aZysWCzQoKKFaCJ4HgZvxZVrIObQ1QRbpgeTdZ5FwPTFoXVJIENcZ3RYYsLGUCfDK9OuC-y7XuAOk_bYEg-ly9RvyvnGjdM6rHOM08BklEVQoJCy8DZvA0RCcHUQGvfGMb3iQiEwO5nbzKBdvw9t93FHBZ1kiZwykxUxuXxkp6VCUIqTy_4qM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+<span class="font-label-caps text-label-caps text-secondary-fixed mb-1">RESIDENTIAL</span>
+<h3 class="font-headline-sm text-headline-sm text-white">Airport Residential Area</h3>
+<p class="text-white/80 font-body-md text-sm mt-2">Integrated aesthetics for high-end homes.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Success Stories Section -->
+<section class="py-stack-lg bg-surface-container-low mt-stack-lg">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-stack-md">
+<span class="font-label-caps text-label-caps text-secondary">REAL RESULTS</span>
+<h2 class="font-headline-md text-headline-md text-primary">Solar Success Stories</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Story 1 -->
+<div class="glass-card p-8 rounded-xl shadow-[0px_4px_20px_rgba(27,94,32,0.04)] border border-white flex flex-col">
+<div class="mb-6 text-secondary">
+<span class="material-symbols-outlined text-4xl" data-icon="trending_down">trending_down</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm mb-4">40% Energy Savings</h4>
+<p class="font-body-md text-on-surface-variant flex-grow">
+                        "Sunshine Solar transformed our manufacturing cost structure. In just 12 months, our electricity overhead dropped by 40%, allowing us to reinvest in new machinery."
+                    </p>
+<div class="mt-8 pt-6 border-t border-outline-variant">
+<p class="font-bold text-primary">Kofi Mensah</p>
+<p class="text-sm text-on-surface-variant italic">Operations Director, Tema Textiles</p>
+</div>
+</div>
+<!-- Story 2 -->
+<div class="glass-card p-8 rounded-xl shadow-[0px_4px_20px_rgba(27,94,32,0.04)] border border-white flex flex-col">
+<div class="mb-6 text-secondary">
+<span class="material-symbols-outlined text-4xl" data-icon="power_off">power_off</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm mb-4">Uninterrupted Service</h4>
+<p class="font-body-md text-on-surface-variant flex-grow">
+                        "Grid instability used to halt our boutique hotel's operations. Since our battery-backed installation, we have had 100% uptime, even during national outages."
+                    </p>
+<div class="mt-8 pt-6 border-t border-outline-variant">
+<p class="font-bold text-primary">Ama Serwaa</p>
+<p class="text-sm text-on-surface-variant italic">Owner, Serwaa Boutique Hotel</p>
+</div>
+</div>
+<!-- Story 3 -->
+<div class="glass-card p-8 rounded-xl shadow-[0px_4px_20px_rgba(27,94,32,0.04)] border border-white flex flex-col">
+<div class="mb-6 text-secondary">
+<span class="material-symbols-outlined text-4xl" data-icon="eco">eco</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm mb-4">Corporate Sustainability</h4>
+<p class="font-body-md text-on-surface-variant flex-grow">
+                        "Achieving our CSR goals became a reality with Sunshine Solar. We are now the first net-zero corporate headquarters in Accra, setting a benchmark for others."
+                    </p>
+<div class="mt-8 pt-6 border-t border-outline-variant">
+<p class="font-bold text-primary">David Boateng</p>
+<p class="text-sm text-on-surface-variant italic">CEO, GreenFinance Ghana</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop text-center">
+<div class="max-w-3xl mx-auto glass-card p-12 rounded-3xl relative overflow-hidden bg-primary text-on-primary">
+<!-- Decorative circle -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-secondary/20 rounded-full blur-3xl"></div>
+<h2 class="font-headline-md text-headline-md mb-6">Ready to Start Your Project?</h2>
+<p class="font-body-lg text-body-lg mb-10 text-primary-fixed">
+                Join the solar revolution. Get a free site assessment and customized energy proposal today.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-white text-primary px-8 py-4 rounded-full font-button-text text-button-text font-bold hover:scale-105 transition-all shadow-lg">
+                    Schedule Free Assessment
+                </button>
+<button class="border-2 border-primary-fixed text-on-primary px-8 py-4 rounded-full font-button-text text-button-text font-bold hover:bg-white/10 transition-all">
+                    View Pricing
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-stack-lg max-w-container-max mx-auto">
+<div class="flex flex-col gap-4">
+<div class="font-headline-sm text-headline-sm font-black text-primary">Sunshine Solar</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Premium renewable energy solutions for a sustainable Ghana. Powering progress with every ray.
+                </p>
+</div>
+<div>
+<h5 class="font-bold text-primary mb-6">Explore</h5>
+<ul class="flex flex-col gap-4 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform inline-block" href="#">Solar Calculator</a></li>
+<li><a class="text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform inline-block" href="#">Sustainability Report</a></li>
+<li><a class="text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform inline-block" href="#">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-primary mb-6">Legal</h5>
+<ul class="flex flex-col gap-4 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform inline-block" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-primary hover:translate-x-1 transition-transform inline-block" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-primary mb-6">Newsletter</h5>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Subscribe for energy saving tips.</p>
+<div class="flex gap-2">
+<input class="bg-surface-container-high border-none rounded-lg px-4 py-2 w-full focus:ring-2 focus:ring-secondary" placeholder="Email address" type="email"/>
+<button class="bg-primary text-white p-2 rounded-lg hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-margin-mobile md:px-margin-desktop py-8 border-t border-outline-variant max-w-container-max mx-auto text-center font-body-md text-body-md text-on-surface-variant">
+            © 2024 Sunshine Solar Systems Ghana Limited. All rights reserved.
+        </div>
+</footer>
+<script>
+        // Micro-interaction for gallery items (staggered entry)
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                        setTimeout(() => {
+                            entry.target.classList.add('opacity-100', 'translate-y-0');
+                            entry.target.classList.remove('opacity-0', 'translate-y-10');
+                        }, index * 100);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.masonry-item').forEach(item => {
+                item.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700', 'ease-out');
+                observer.observe(item);
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                menuIcon.textContent = mobileMenu.classList.contains('hidden') ? 'menu' : 'close';
+            });
+        }
+
+        // Sticky Nav logic (opacity change on scroll)
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2');
+                nav.classList.remove('py-unit-stack-sm');
+            } else {
+                nav.classList.remove('py-2');
+                nav.classList.add('py-unit-stack-sm');
+            }
+        });
+    </script>
+</body></html>

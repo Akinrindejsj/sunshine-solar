@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#dadada",
+                    "error-container": "#ffdad6",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-error-container": "#93000a",
+                    "primary-fixed-dim": "#91d78a",
+                    "tertiary": "#583100",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#6c5000",
+                    "inverse-primary": "#91d78a",
+                    "on-primary-container": "#90d689",
+                    "primary-container": "#1b5e20",
+                    "primary-fixed": "#acf4a4",
+                    "on-tertiary-fixed": "#2c1600",
+                    "tertiary-fixed-dim": "#ffb870",
+                    "secondary-fixed-dim": "#fabd00",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "surface-container-high": "#e8e8e8",
+                    "outline-variant": "#c0c9bb",
+                    "on-background": "#1a1c1c",
+                    "background": "#f9f9f9",
+                    "secondary-fixed": "#ffdf9e",
+                    "surface-container-low": "#f3f3f3",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-container": "#794500",
+                    "secondary": "#785900",
+                    "on-tertiary-fixed-variant": "#693c00",
+                    "surface": "#f9f9f9",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#002203",
+                    "secondary-container": "#fdc003",
+                    "primary": "#00450d",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-secondary-fixed": "#261a00",
+                    "on-primary-fixed-variant": "#0c5216",
+                    "surface-container": "#eeeeee",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#2a6b2c",
+                    "on-surface-variant": "#41493e",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#ffdcbe",
+                    "inverse-surface": "#2f3131",
+                    "on-tertiary-container": "#ffb66b",
+                    "outline": "#717a6d",
+                    "on-secondary-fixed-variant": "#5b4300",
+                    "on-surface": "#1a1c1c",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "margin-desktop": "64px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "stack-sm": "12px",
+                    "stack-lg": "48px",
+                    "unit": "8px",
+                    "stack-md": "24px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Montserrat"],
+                    "display-lg-mobile": ["Montserrat"],
+                    "button-text": ["Montserrat"],
+                    "label-caps": ["Inter"],
+                    "headline-md": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "button-text": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.03em", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.08em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .sun-gradient {
+            background: linear-gradient(135deg, #fabd00 0%, #fdc003 50%, #785900 100%);
+        }
+        .active-accordion {
+            max-height: 500px;
+            opacity: 1;
+            margin-top: 16px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-surface-container/70 backdrop-blur-md border-b border-white/10 shadow-[0px_4px_20px_rgba(27,94,32,0.04)]">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit-stack-sm max-w-container-max mx-auto h-20">
+<div class="font-display-lg text-headline-sm font-bold text-primary dark:text-primary-fixed">
+                Sunshine Solar
+            </div>
+<div class="hidden md:flex items-center gap-stack-md font-button-text text-button-text">
+<a class="text-on-surface-variant hover:text-secondary transition-transform hover:scale-105 duration-300" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-secondary transition-transform hover:scale-105 duration-300" href="about.html">About</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-secondary font-bold hover:text-secondary transition-transform hover:scale-105 duration-300" href="services.html">Services</a>
+<a class="text-on-surface-variant hover:text-secondary transition-transform hover:scale-105 duration-300" href="projects.html">Projects</a>
+<a class="text-on-surface-variant hover:text-secondary transition-transform hover:scale-105 duration-300" href="products.html">Products</a>
+<a class="text-on-surface-variant hover:text-secondary transition-transform hover:scale-105 duration-300" href="#">Blog</a>
+</div>
+<div class="flex items-center gap-3">
+<a class="hidden md:inline-block bg-primary text-white px-stack-md py-stack-sm rounded-full font-button-text text-button-text hover:scale-105 transition-all duration-300 shadow-md" href="contact.html">Get a Quote</a>
+<button id="mobile-menu-btn" class="md:hidden p-2" aria-label="Toggle menu">
+<span id="menu-icon" class="material-symbols-outlined text-primary text-3xl">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-md border-t border-outline-variant px-margin-mobile py-6 space-y-4">
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="index.html">Home</a>
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="about.html">About</a>
+<a class="block font-button-text text-button-text text-primary border-b border-outline-variant/30 pb-3" href="services.html">Services</a>
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="projects.html">Projects</a>
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="products.html">Products</a>
+<a class="block font-button-text text-button-text text-on-surface-variant hover:text-secondary border-b border-outline-variant/30 pb-3" href="#">Blog</a>
+<a class="block w-full text-center bg-primary text-on-primary px-6 py-3 rounded-full font-button-text text-button-text mt-2" href="contact.html">Get a Quote</a>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative pt-40 pb-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-[0.8]" data-alt="A cinematic wide shot of a luxury modern eco-home in Ghana featuring sleek solar panels integrated into the architecture. The scene is bathed in golden hour sunlight, creating a warm, sun-drenched atmosphere with long soft shadows and a high-key, sophisticated aesthetic. The background shows lush tropical greenery under a clear, bright sky, emphasizing a premium renewable energy lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6Yg8BNE1ON7iOwPbzBh9b6IhKO4IBiNiIvrPcg1PNf9Uoe56-LqdrBuj3UAy7vUevTWfbY9oJA7fk0Ic5NEHkRpPJLIfonzGrteEnNpOzCDX0V50x2HP4_-BfGWywYsARRORhBjSUxSW-zAKJYJI7brusqHw1joOO7LfSXLEkMICGJizormXtN9OHTbUdwIVq6NYKmw_c8WSkVB9K-DvES3TKDE7pRa7WWPfPxWMQzGQTZ8dDk3b_UtWeGT7HZSX7uyhTUKHesWw"/>
+<div class="absolute inset-0 bg-gradient-to-b from-white/20 to-background/100"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<span class="inline-block font-label-caps text-label-caps text-secondary mb-stack-sm bg-secondary/10 px-stack-sm py-1 rounded-full border border-secondary/20">Clean Energy Future</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-stack-md max-w-3xl mx-auto">
+                Our Renewable Energy Solutions
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Powering Ghana's homes and businesses with premium, high-efficiency solar technology designed for the tropical sun.
+            </p>
+</div>
+</header>
+<!-- Service Grid -->
+<section class="py-stack-lg bg-background">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Solar Panel Installation -->
+<div class="glass-card rounded-xl overflow-hidden group hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close-up of premium monochromatic solar panels being installed on a modern roof under bright, clear Ghana skies. The lighting is high-key and natural, highlighting the sleek texture of the photovoltaic cells. The image has a professional, clean corporate aesthetic with a focus on sustainable technology and precision engineering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWLzB7Vts_ncjwCZvVJRi7H6xDpxGPgT4sp1W6oBd2DOHvWWbpEKCJ5Jm6tZjxA90UiQgTTHkQyHr3_FO-31xiVA9o1rtYBYky449MrGVF7Rl54klZ_ICoK2TlucU6B_0JhyTnZt-yi22vh-7BchoRIyX1s7IHVAHENlmmjHylM8KbVE-s5sbMEqElpM_6KLyhkZb-fleZYcPQpUIQnZSc9pV2634YmdMtCY1tyf0Dsi64DOEHpoyirHZZLOC8ooYfBRCWLc-eWjo"/>
+<div class="absolute top-4 left-4 bg-primary p-2 rounded-lg text-white">
+<span class="material-symbols-outlined">solar_power</span>
+</div>
+</div>
+<div class="p-stack-md">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-stack-sm">Solar Panel Installation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                            Precision-engineered residential solar arrays tailored for maximum yield in high-temperature climates.
+                        </p>
+<a class="inline-flex items-center gap-2 font-button-text text-button-text text-secondary hover:text-primary-container transition-colors group" href="#">
+                            Learn More 
+                            <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Solar Battery Systems -->
+<div class="glass-card rounded-xl overflow-hidden group hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A clean, minimalist utility room interior showing a sleek, wall-mounted solar battery storage system. The design is modern and high-tech, with glowing LED status indicators in soft gold. Soft daylight spills into the room, creating an airy, luxury environment that emphasizes reliability and state-of-the-art energy independence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyTs1dEqArnBUtlvptaWpdwJCwLGRvg9B9m1P1VDzYN3YUklswZ4SfZg9eTpvnwJviUcVlTfrLsAyw71JScgzCSLGP-3j-ANC1BlrY1Pv4uXjQLQ9Dc4MpLPCDCrQWLVn2GEifFymIwqsxitXE2BYScWvglIJf3jOqBwR_1iERr6EmNU-_EjM7WfBiz2OYpWQCTLLxvwKsVwQpZabryN6SW9w2XxZUwtewHqPJ4sqj25t8DMUpqhXrnXrOxvtP0XQBl6fQqFY0JPY"/>
+<div class="absolute top-4 left-4 bg-primary p-2 rounded-lg text-white">
+<span class="material-symbols-outlined">battery_charging_full</span>
+</div>
+</div>
+<div class="p-stack-md">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-stack-sm">Solar Battery Systems</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                            Advanced Lithium-ion storage solutions ensuring your home remains powered through the night and outages.
+                        </p>
+<a class="inline-flex items-center gap-2 font-button-text text-button-text text-secondary hover:text-primary-container transition-colors group" href="#">
+                            Learn More 
+                            <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Inverter Installation -->
+<div class="glass-card rounded-xl overflow-hidden group hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Technician in a professional uniform installing a high-end smart solar inverter in a bright, modern electrical room. The setting is clean and professional, using high-key lighting to emphasize the 'Eco-Luxury' brand identity. The inverter features a digital display showing energy flow in Solar Gold accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqO366pcCNHHqUWscaNjGgyzJ8CVZidL0WuJ92bqjMGVcCLMsdKq9yV8BtDk-pklKiioYsIIW50VfXK46e8n5RW7USOtM332t8O-hdxkaHe-bKb5FxhMuRC0ttNTmvBrjJD6AY0i0hqxdgMwVMvSv1WNn4kuV9GeritD92edMDWH8tAeaJvUV-8zLTNdc_ePobi7MyXo7Gb4-cliO2wmuCjNwPfut2c1erXNm74LkTZFZWQFOPCQHVW0U27tjfqQP43Pb-5Z2MB1I"/>
+<div class="absolute top-4 left-4 bg-primary p-2 rounded-lg text-white">
+<span class="material-symbols-outlined">settings_input_component</span>
+</div>
+</div>
+<div class="p-stack-md">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-stack-sm">Inverter Installation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                            Smart inverter technology to convert and manage power with industry-leading efficiency and monitoring.
+                        </p>
+<a class="inline-flex items-center gap-2 font-button-text text-button-text text-secondary hover:text-primary-container transition-colors group" href="#">
+                            Learn More 
+                            <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Commercial Solar -->
+<div class="glass-card rounded-xl overflow-hidden group hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A sprawling commercial building with a vast array of solar panels on the roof. The image is captured from an elevated drone perspective, showcasing the scale of the sustainable installation. The lighting is bright and optimistic, reflecting a modern corporate commitment to green energy and sustainability in Ghana." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR13kij8uUn2szW8R7ds9o3uIZ9BtcNsbqV9jkcWK7L5ZvrK7rljCAXjvEYH2tpo-u6fxAMX89Y9xcaQaUhiBZi-q-CPc5VyFmefy7Mk1xVU2ViGr2IN1CFDidLtyJlPCs7R8_XI_xMnf1ip5MoZ3e9TsyAxfBHQ29PLBot7nsH5XGZ0A81dKBcKeZXYQFtgALom26FbPO2Hi6AAu5vU_p1BdmKKQNGS6NhyoTwHnFLYXOP3k7UzdRAS13DUVJXngRkJWljtVec9A"/>
+<div class="absolute top-4 left-4 bg-primary p-2 rounded-lg text-white">
+<span class="material-symbols-outlined">business</span>
+</div>
+</div>
+<div class="p-stack-md">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-stack-sm">Commercial Solar</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                            Scaleable solar farms and rooftop solutions for businesses looking to slash overheads and carbon footprints.
+                        </p>
+<a class="inline-flex items-center gap-2 font-button-text text-button-text text-secondary hover:text-primary-container transition-colors group" href="#">
+                            Learn More 
+                            <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Backup Power -->
+<div class="glass-card rounded-xl overflow-hidden group hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A warm, cozy living room in a modern home during the evening. While the surrounding neighborhood is dark, this home is brightly lit with warm, inviting lights, showing the reliability of solar backup power. The visual style is premium and high-end, focusing on comfort and reliability provided by solar energy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeB7iDmsX4LXU7IN6RBFaDfy1j-9WD-lhUuw7nrf_V8KlmUdK99kdB47HttlJWz8MH1UnGoqYhrUAOWHWmSw7rwCkWo97Y5AuL3sOy6gyRUt3yIW_cInKq21KFTAT7q_sv4u6XnCr23ZtKPQgNjVzs2cYdJCsfKqOHX5At7qXRD9D4MLbYNmShmexCI2ZBdonKXYTcoe5fNTwk673lhgQdFvkE93cpP-v0CS60ZygUpNNwVssFchBY81TL-rJhk7gpu9qZG1Uj3BM"/>
+<div class="absolute top-4 left-4 bg-primary p-2 rounded-lg text-white">
+<span class="material-symbols-outlined">backup</span>
+</div>
+</div>
+<div class="p-stack-md">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-stack-sm">Backup Power</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                            Seamless failover systems that activate instantly when the grid goes down, keeping your life uninterrupted.
+                        </p>
+<a class="inline-flex items-center gap-2 font-button-text text-button-text text-secondary hover:text-primary-container transition-colors group" href="#">
+                            Learn More 
+                            <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Maintenance -->
+<div class="glass-card rounded-xl overflow-hidden group hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A clean, close-up shot of a maintenance professional gently cleaning a solar panel surface with specialized equipment. The scene is bright and airy, emphasizing the meticulous care and premium service quality. Water droplets glisten in the sunlight, creating a fresh and clean aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeRLMUez3i58bR3fKkaXvuzj28QFoXni89TmsLnW0uq4KRPYwZSN7knmOt1qI804BJoXF-2XGUMR3bjQu_QDUxCDFSknoEam5szXYiRd8zxYUGnPZhg39wf39cTmg2ORUzu_yyks52fYMRAoB-uh3GFxY2H8T-IzWQ9M3iIbMU6qrkJ8PVoZJJ9Bc4HXgyoNaYSHqeFjAgqVoBQjyi_XZrJCppJzB-XQNjf0g67Ej1AvMApd4zBgUvx7Nb2wff7ER2EV4_j2Qn_Dw"/>
+<div class="absolute top-4 left-4 bg-primary p-2 rounded-lg text-white">
+<span class="material-symbols-outlined">build</span>
+</div>
+</div>
+<div class="p-stack-md">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-stack-sm">Maintenance</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                            Routine optimization, cleaning, and health checks to ensure your solar investment performs at its peak for decades.
+                        </p>
+<a class="inline-flex items-center gap-2 font-button-text text-button-text text-secondary hover:text-primary-container transition-colors group" href="#">
+                            Learn More 
+                            <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Professional Process -->
+<section class="py-24 bg-surface-container-low overflow-hidden relative">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-secondary to-transparent opacity-20"></div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-stack-sm">Your Journey to Energy Independence</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto">A seamless 4-step process designed to make your transition to solar effortless and professional.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter relative">
+<!-- Connective Line -->
+<div class="hidden md:block absolute top-12 left-0 w-full h-0.5 bg-outline-variant z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 text-center flex flex-col items-center">
+<div class="w-24 h-24 rounded-full bg-white border-4 border-primary flex items-center justify-center mb-stack-md shadow-lg group hover:bg-primary transition-all duration-300">
+<span class="material-symbols-outlined text-[40px] text-primary group-hover:text-white">handshake</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Consultation</h4>
+<p class="text-on-surface-variant text-body-md">Personalized energy assessment of your needs and property potential.</p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 text-center flex flex-col items-center">
+<div class="w-24 h-24 rounded-full bg-white border-4 border-secondary flex items-center justify-center mb-stack-md shadow-lg group hover:bg-secondary transition-all duration-300">
+<span class="material-symbols-outlined text-[40px] text-secondary group-hover:text-white">architecture</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Design</h4>
+<p class="text-on-surface-variant text-body-md">Custom solar blueprints and financial projections for your approval.</p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 text-center flex flex-col items-center">
+<div class="w-24 h-24 rounded-full bg-white border-4 border-primary flex items-center justify-center mb-stack-md shadow-lg group hover:bg-primary transition-all duration-300">
+<span class="material-symbols-outlined text-[40px] text-primary group-hover:text-white">engineering</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Installation</h4>
+<p class="text-on-surface-variant text-body-md">Rapid, professional deployment by our certified Ghanaian engineering team.</p>
+</div>
+<!-- Step 4 -->
+<div class="relative z-10 text-center flex flex-col items-center">
+<div class="w-24 h-24 rounded-full bg-white border-4 border-secondary flex items-center justify-center mb-stack-md shadow-lg group hover:bg-secondary transition-all duration-300">
+<span class="material-symbols-outlined text-[40px] text-secondary group-hover:text-white">verified</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Maintenance</h4>
+<p class="text-on-surface-variant text-body-md">Ongoing support and monitoring to guarantee lifetime efficiency.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-24 bg-background">
+<div class="max-w-3xl mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-stack-sm">Solar Insights &amp; Support</h2>
+<p class="text-on-surface-variant">Answering common questions about the switch to solar in Ghana.</p>
+</div>
+<div class="space-y-stack-md">
+<!-- FAQ Item 1 -->
+<div class="glass-card rounded-xl p-stack-md cursor-pointer group hover:bg-white/90 transition-all duration-300" onclick="toggleAccordion(this)">
+<div class="flex justify-between items-center">
+<h4 class="font-headline-sm text-[18px] text-primary">How long does a typical installation take?</h4>
+<span class="material-symbols-outlined text-secondary transform transition-transform duration-300">expand_more</span>
+</div>
+<div class="overflow-hidden max-h-0 opacity-0 transition-all duration-500 ease-in-out">
+<p class="text-on-surface-variant pt-stack-sm border-t border-outline-variant mt-stack-sm">
+                            Most residential installations are completed within 3 to 5 business days, depending on the complexity of the roof and the size of the system. Commercial projects vary based on scale.
+                        </p>
+</div>
+</div>
+<!-- FAQ Item 2 -->
+<div class="glass-card rounded-xl p-stack-md cursor-pointer group hover:bg-white/90 transition-all duration-300" onclick="toggleAccordion(this)">
+<div class="flex justify-between items-center">
+<h4 class="font-headline-sm text-[18px] text-primary">Does solar work during the rainy season?</h4>
+<span class="material-symbols-outlined text-secondary transform transition-transform duration-300">expand_more</span>
+</div>
+<div class="overflow-hidden max-h-0 opacity-0 transition-all duration-500 ease-in-out">
+<p class="text-on-surface-variant pt-stack-sm border-t border-outline-variant mt-stack-sm">
+                            Yes. Solar panels don't need direct heat; they need light. While efficiency might be lower on heavily overcast days, our high-grade panels are designed to capture diffused light effectively throughout the Ghanaian rainy season.
+                        </p>
+</div>
+</div>
+<!-- FAQ Item 3 -->
+<div class="glass-card rounded-xl p-stack-md cursor-pointer group hover:bg-white/90 transition-all duration-300" onclick="toggleAccordion(this)">
+<div class="flex justify-between items-center">
+<h4 class="font-headline-sm text-[18px] text-primary">What is the lifespan of the battery systems?</h4>
+<span class="material-symbols-outlined text-secondary transform transition-transform duration-300">expand_more</span>
+</div>
+<div class="overflow-hidden max-h-0 opacity-0 transition-all duration-500 ease-in-out">
+<p class="text-on-surface-variant pt-stack-sm border-t border-outline-variant mt-stack-sm">
+                            Our premium Lithium-ion batteries typically last between 10 to 15 years, depending on usage patterns and maintenance. We offer comprehensive warranties to ensure your peace of mind.
+                        </p>
+</div>
+</div>
+<!-- FAQ Item 4 -->
+<div class="glass-card rounded-xl p-stack-md cursor-pointer group hover:bg-white/90 transition-all duration-300" onclick="toggleAccordion(this)">
+<div class="flex justify-between items-center">
+<h4 class="font-headline-sm text-[18px] text-primary">Can I go completely off-grid?</h4>
+<span class="material-symbols-outlined text-secondary transform transition-transform duration-300">expand_more</span>
+</div>
+<div class="overflow-hidden max-h-0 opacity-0 transition-all duration-500 ease-in-out">
+<p class="text-on-surface-variant pt-stack-sm border-t border-outline-variant mt-stack-sm">
+                            Absolutely. With a correctly sized array and adequate battery storage, we can design a system that allows you to be 100% independent of the national grid.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-stack-lg max-w-container-max mx-auto">
+<div class="space-y-stack-sm">
+<div class="font-headline-sm text-headline-sm font-black text-primary">Sunshine Solar</div>
+<p class="font-body-md text-on-surface-variant">Ghana's premier provider of high-efficiency renewable energy systems for luxury homes and enterprises.</p>
+</div>
+<div>
+<h5 class="font-bold text-primary mb-stack-md">Quick Links</h5>
+<ul class="space-y-2">
+<li><a class="text-on-surface-variant hover:text-primary transition-transform hover:translate-x-1 inline-block" href="#">Solar Calculator</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-transform hover:translate-x-1 inline-block" href="#">Sustainability Report</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-transform hover:translate-x-1 inline-block" href="#">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-primary mb-stack-md">Company</h5>
+<ul class="space-y-2">
+<li><a class="text-on-surface-variant hover:text-primary transition-transform hover:translate-x-1 inline-block" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-transform hover:translate-x-1 inline-block" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-primary mb-stack-md">Newsletter</h5>
+<p class="text-on-surface-variant mb-4">Stay updated with the latest in solar tech.</p>
+<div class="flex">
+<input class="bg-white border-none rounded-l-lg px-4 py-2 w-full focus:ring-2 focus:ring-secondary" placeholder="Your email" type="email"/>
+<button class="bg-primary text-white px-4 py-2 rounded-r-lg hover:bg-primary-container transition-colors">Join</button>
+</div>
+</div>
+</div>
+<div class="text-center py-stack-md border-t border-outline-variant px-margin-mobile">
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Sunshine Solar Systems Ghana Limited. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                menuIcon.textContent = mobileMenu.classList.contains('hidden') ? 'menu' : 'close';
+            });
+        }
+
+        function toggleAccordion(element) {
+            const content = element.querySelector('.overflow-hidden');
+            const icon = element.querySelector('.material-symbols-outlined');
+            
+            // Close others
+            document.querySelectorAll('.active-accordion').forEach(openItem => {
+                if(openItem !== content) {
+                    openItem.classList.remove('active-accordion');
+                    openItem.previousElementSibling.querySelector('.material-symbols-outlined').style.transform = 'rotate(0deg)';
+                }
+            });
+
+            // Toggle current
+            if (content.classList.contains('active-accordion')) {
+                content.classList.remove('active-accordion');
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                content.classList.add('active-accordion');
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+    </script>
+</body></html>
